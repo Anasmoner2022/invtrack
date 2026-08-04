@@ -1,0 +1,6 @@
+sku,name,category,quantity,unit_price
+SKU001,Widget A,Hardware,120,4.50
+SKU002,Bolt Set,Hardware,15,2.25
+SKU003,Cafe Mug,Kitchenware,8,7.99
+SKU004,Steel Hammer,Hardware,45,12.00
+SKU005,Desk Lamp,Office,30,18.50

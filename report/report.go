@@ -33,7 +33,7 @@ func Truncate(name string, maxLen int) string {
 // internal formatting detail of this package, not part of report's public
 // API. Callers outside this package should go through FormatTable, which
 // calls this internally.
-func buildHeader(title string) string {
+func BuildHeader(title string) string {
 	bar := strings.Repeat("=", len(title))
 	return fmt.Sprintf("%s\n%s\n%s\n", bar, title, bar)
 }
@@ -42,7 +42,7 @@ func buildHeader(title string) string {
 // item list.
 func FormatTable(title string, items []parser.Item, s Summary) string {
 	var b strings.Builder
-	b.WriteString(buildHeader(title))
+	b.WriteString(BuildHeader(title))
 	b.WriteString(fmt.Sprintf("items: %d   total value: $%.2f\n\n", s.ItemCount, s.TotalValue))
 
 	b.WriteString("top categories:\n")

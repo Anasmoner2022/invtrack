@@ -46,7 +46,21 @@ func main() {
 		return
 	}
 
-	fmt.Print(report.buildHeader("Inventory Report"))
+	fmt.Print(report.BuildHeader("Inventory Report"))
 
 	fmt.Print(report.FormatTable("Inventory Report", allItems, summary))
 }
+
+// go vet ./...
+// go test ./...            # run this first once the build succeeds
+// go run . -top 3 testdata/warehouse1.csv testdata/warehouse2.csv
+// go run . -json -top 3 testdata/warehouse1.csv testdata/warehouse2.csv
+
+// invtrack/
+//   main.go             — CLI orchestration only
+//   parser/              — CSV -> []Item
+//   inventory/            — aggregation logic (totals, grouping, ranking)
+//   report/               — table/JSON formatting
+//   testdata/             — two sample warehouse CSVs
+
+//   go run . -top 3 testdata/warehouse1.csv testdata/warehouse2.csv

@@ -13,6 +13,7 @@ import (
 )
 
 func main() {
+	fmt.Println("Hello")
 	threshold := flag.Int("threshold", 10, "quantity below which an item counts as low stock")
 	topN := flag.Int("top", 5, "number of top categories to show")
 	jsonOut := flag.Bool("json", false, "emit the report as JSON instead of a table")

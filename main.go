@@ -46,7 +46,7 @@ func main() {
 		return
 	}
 
-	fmt.Print(report.buildHeader("Inventory Report"))
+	fmt.Print(report.BuildHeader("Inventory Report"))
 
 	fmt.Print(report.FormatTable("Inventory Report", allItems, summary))
 }

@@ -14,9 +14,9 @@ type CategoryTotal struct {
 // TotalInventoryValue returns the sum of (quantity * unit price) across
 // every item.
 func TotalInventoryValue(items []parser.Item) float64 {
-	var total float32
+	var total float64
 	for _, it := range items {
-		total += float32(it.Quantity) * float32(it.UnitPrice)
+		total += float64(it.Quantity) * float64(it.UnitPrice)
 	}
 	return float64(total)
 }
